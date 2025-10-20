@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+langchain-groq
+langgraph
+chainlit
+supabase
+sentence-transformers
+python-dotenv
+#pytest
